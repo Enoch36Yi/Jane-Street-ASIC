@@ -28,7 +28,7 @@ For GASLEAD, the emulator takes the ADC’s place on the test bench. A host supp
 | Replay test | Expected behavior |
 |---|---|
 | Run the same recording twice | The accepted samples, conversion IDs and frame powers match. |
-| Read the same conversion twice | The [sample validator](https://github.com/Enoch36Yi/GASLEAD-IC/blob/main/DSP/spi-receiver/sample-validator/README.md) accepts the sample once. |
+| Read the same conversion twice | The [sample validator](https://github.com/Enoch36Yi/GASLEAD-IC/blob/main/DSP/sample-validator/README.md) accepts the sample once. |
 | Send two equal amplitudes with consecutive IDs | The validator accepts both samples. |
 | Skip a conversion | The next accepted sample marks a discontinuity and starts a new history. |
 
